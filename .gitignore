@@ -1,0 +1,13 @@
+*.key
+*.env
+.env
+config.xml
+*.log
+*.db
+*.bak*
+__pycache__/
+*.magnet
+*.torrent
+*.strm
+report.json
+probes.json
